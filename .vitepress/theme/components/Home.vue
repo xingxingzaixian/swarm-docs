@@ -83,7 +83,7 @@ import { featured, githubUrl, TAG, githubReleasesPage } from '../data/downloads'
       <ul>
         <li><strong>单聊与群聊</strong><span>文字、表情、图片；一个群最多 20 人</span></li>
         <li><strong>发文件与文件夹</strong><span>拖拽即可，断点续传，对方离线时自动排队</span></li>
-        <li><strong>截图标注</strong><span>框选、箭头、马赛克、序号，截完直接进聊天框</span></li>
+        <li><strong>截图标注</strong><span>延时、滚动长图、整屏与焦点窗、标注取色贴图；Enter 复制，Ctrl+Enter 发聊天</span></li>
         <li><strong>共享中心</strong><span>挂出自己的目录，别人按需自取，只能读不能改</span></li>
         <li><strong>局域网内更新</strong><span>从版本更高的那台电脑取新版，全程不连外网</span></li>
         <li><strong>全局快捷键</strong><span>应用收在托盘里也能一键截图、一键唤出</span></li>

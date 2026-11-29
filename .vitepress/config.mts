@@ -54,6 +54,7 @@ export default {
           items: [
             { text: '别人怎么出现在列表里', link: '/guide/peers' },
             { text: '聊天', link: '/guide/chat' },
+            { text: '截图与标注', link: '/guide/screenshots' },
             { text: '群聊', link: '/guide/group' },
             { text: '文件传到哪去了', link: '/guide/transfers' },
             { text: '共享中心', link: '/guide/share-center' },
