@@ -86,4 +86,4 @@ make package      # 出安装包
 2. 在 `CHANGELOG.md` 里补一节 `## [x.y.z] - YYYY-MM-DD`（**缺这一节，发布流水线直接失败**，它不会用提交列表凑一份看着像说明的东西）；
 3. 打 tag 推送。三平台产物由 `.github/workflows/release.yml` 在各自的原生 runner 上构建，Release 正文取自 CHANGELOG 的同名小节。
 
-tag（`v0.1.5`）与 `Version`（`0.1.5`）不一致时，流水线同样会失败。
+tag（`v0.1.8`）与 `Version`（`0.1.8`）不一致时，流水线同样会失败。
