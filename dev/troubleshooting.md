@@ -17,7 +17,7 @@ description: 构建与开发环境的七个高频故障：Go 版本冲突、GORO
 ```powershell
 go version                                 # 本机 Go
 go version (Get-Command wails3).Source     # CLI 的构建版本，两者应一致
-go install github.com/wailsapp/wails/v3/cmd/wails3@v3.0.0-beta.29
+go install github.com/wailsapp/wails/v3/cmd/wails3@v3.2.0
 ```
 
 多版本 Go（vfox / asdf / scoop）下格外容易踩：`go install` 把 CLI 装进**当时激活的那个 Go 的 `GOPATH\bin`**，切换 Go 版本不会更新它，旧副本仍留在 PATH 上（`Get-Command wails3 -All` 可列出全部）。用 `pack.ps1` 构建可以绕开。

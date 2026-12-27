@@ -9,7 +9,7 @@
  * 没有填 mirror 的条目，页面不会显示「国内下载」按钮（不会出现死链）。
  */
 
-export const TAG = 'v0.1.8'
+export const TAG = 'v0.1.9'
 
 export const REPO = {
   github: 'xingxingzaixian/SwarmLink',

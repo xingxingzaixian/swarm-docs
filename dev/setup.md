@@ -9,7 +9,7 @@ description: Go、Node、wails3 CLI、NSIS 的版本要求与一行校验命令�
 |---|---|---|
 | Go | **≥ 1.26**（以 `go.mod` 为准） | 后端构建与测试 |
 | Node | **≥ 24**（见 `frontend/.nvmrc`） | 前端构建；测试直接用 Node 跑 `.ts`，依赖类型擦除 |
-| `wails3` CLI | **v3.0.0-beta.29**，且**必须用与本机相同的 Go 版本编译** | 桌面端构建 |
+| `wails3` CLI | **v3.2.0**，且**必须用与本机相同的 Go 版本编译** | 桌面端构建 |
 | NSIS（`makensis`） | 任意较新版本 | 仅打 Windows 安装包时需要 |
 
 ## 一行校验
